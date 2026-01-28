@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Product Manager Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="work.html" class="nav-link">Work</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <h1 class="page-title">Blog & Writings</h1>
+            <p class="page-subtitle">
+                Thoughts on product management, technology, and lessons learned
+                along the way.
+            </p>
+        </section>
+
+        <section class="blog-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="linkedin">LinkedIn</button>
+            <button class="filter-btn" data-filter="substack">Substack</button>
+            <button class="filter-btn" data-filter="medium">Medium</button>
+        </section>
+
+        <section class="blog-grid">
+            <!-- Featured Post -->
+            <article class="blog-card featured" data-source="substack">
+                <div class="blog-card-image">
+                    <div class="image-placeholder">Article Image</div>
+                </div>
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">Substack</span>
+                        <span class="blog-card-date">January 2025</span>
+                    </div>
+                    <h2 class="blog-card-title">The Art of Saying No: A PM's Guide to Prioritization</h2>
+                    <p class="blog-card-excerpt">
+                        In product management, what you choose not to build is often more
+                        important than what you build. Here's my framework for making those
+                        tough prioritization decisions while keeping stakeholders aligned.
+                    </p>
+                    <a href="https://substack.com/@yourname/article-1" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on Substack
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Regular Posts -->
+            <article class="blog-card" data-source="linkedin">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">LinkedIn</span>
+                        <span class="blog-card-date">January 2025</span>
+                    </div>
+                    <h3 class="blog-card-title">5 Lessons from Launching My First 0-to-1 Product</h3>
+                    <p class="blog-card-excerpt">
+                        Building something from scratch taught me more about product
+                        management than years of iterating on existing products. Here's
+                        what I learned.
+                    </p>
+                    <a href="https://linkedin.com/in/yourprofile/posts/article-1" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on LinkedIn
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="substack">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">Substack</span>
+                        <span class="blog-card-date">December 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">How I Use AI Tools in My PM Workflow</h3>
+                    <p class="blog-card-excerpt">
+                        AI is changing how we work. Here's a practical look at the tools
+                        I use daily and how they've improved my productivity as a PM.
+                    </p>
+                    <a href="https://substack.com/@yourname/article-2" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on Substack
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="medium">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">Medium</span>
+                        <span class="blog-card-date">November 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">The Product Manager's Guide to Working with Data Scientists</h3>
+                    <p class="blog-card-excerpt">
+                        Collaboration between PMs and data scientists can be challenging.
+                        Here's how to build a productive partnership that leads to better
+                        products.
+                    </p>
+                    <a href="https://medium.com/@yourname/article-1" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on Medium
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="linkedin">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">LinkedIn</span>
+                        <span class="blog-card-date">October 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">Why I Stopped Chasing "Best Practices"</h3>
+                    <p class="blog-card-excerpt">
+                        There's no one-size-fits-all in product management. Here's why
+                        context matters more than frameworks and how to develop your own
+                        approach.
+                    </p>
+                    <a href="https://linkedin.com/in/yourprofile/posts/article-2" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on LinkedIn
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="substack">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">Substack</span>
+                        <span class="blog-card-date">September 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">Stakeholder Management: Lessons from the Trenches</h3>
+                    <p class="blog-card-excerpt">
+                        Managing stakeholder expectations is half the job of a PM. Here
+                        are techniques that have helped me navigate complex organizational
+                        dynamics.
+                    </p>
+                    <a href="https://substack.com/@yourname/article-3" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on Substack
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="medium">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">Medium</span>
+                        <span class="blog-card-date">August 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">From Engineer to PM: My Career Transition Story</h3>
+                    <p class="blog-card-excerpt">
+                        Making the switch from engineering to product management was one of
+                        the best decisions I made. Here's how I did it and what I wish I
+                        knew earlier.
+                    </p>
+                    <a href="https://medium.com/@yourname/article-2" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on Medium
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-source="linkedin">
+                <div class="blog-card-content">
+                    <div class="blog-card-meta">
+                        <span class="blog-card-source">LinkedIn</span>
+                        <span class="blog-card-date">July 2024</span>
+                    </div>
+                    <h3 class="blog-card-title">The One Question That Changed How I Run Meetings</h3>
+                    <p class="blog-card-excerpt">
+                        A simple question that transformed my meetings from time-wasters
+                        to productive sessions. It takes 10 seconds but saves hours.
+                    </p>
+                    <a href="https://linkedin.com/in/yourprofile/posts/article-3" target="_blank" rel="noopener noreferrer" class="blog-card-link">
+                        Read on LinkedIn
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-content">
+                <h2>Subscribe to My Newsletter</h2>
+                <p>
+                    Get my latest thoughts on product management, career advice, and
+                    industry insights delivered to your inbox.
+                </p>
+                <a href="https://substack.com/@yourname" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    Subscribe on Substack
+                </a>
+            </div>
+        </section>
+
+        <section class="platforms-section">
+            <h2>Find Me On</h2>
+            <div class="platforms-grid">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="platform-card">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>LinkedIn</h3>
+                    <p>Professional updates and career insights</p>
+                </a>
+                <a href="https://substack.com/@yourname" target="_blank" rel="noopener noreferrer" class="platform-card">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                    </div>
+                    <h3>Substack</h3>
+                    <p>Long-form articles and deep dives</p>
+                </a>
+                <a href="https://medium.com/@yourname" target="_blank" rel="noopener noreferrer" class="platform-card">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3>Medium</h3>
+                    <p>Stories and experiences from the field</p>
+                </a>
+                <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer" class="platform-card">
+                    <div class="platform-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </div>
+                    <h3>Twitter</h3>
+                    <p>Quick thoughts and industry commentary</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener noreferrer">Twitter</a>
+                <a href="https://substack.com/@yourname" target="_blank" rel="noopener noreferrer">Substack</a>
+                <a href="mailto:your.email@example.com">Email</a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
